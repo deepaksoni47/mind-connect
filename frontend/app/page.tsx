@@ -71,8 +71,11 @@ export default function Page() {
             onNavigateToStories={() => setActiveScreen("stories")}
             onNavigateToExplore={() => {
               setActiveScreen("explore");
+              // Wait for the target section to mount before scrolling.
               setTimeout(() => {
-                document.getElementById("focus-games")?.scrollIntoView({ behavior: "smooth" });
+                document
+                  .getElementById("focus-games")
+                  ?.scrollIntoView({ behavior: "smooth" });
               }, 100);
             }}
           />

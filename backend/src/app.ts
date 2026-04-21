@@ -18,6 +18,7 @@ if (env.nodeEnv === "production") {
 app.use(helmet());
 app.use(
   cors({
+    // Production only allows configured frontend origins.
     origin: (origin, callback) => {
       if (env.nodeEnv !== "production") {
         callback(null, true);
