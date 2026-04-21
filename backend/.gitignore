@@ -2,3 +2,8 @@ node_modules/
 dist/
 .env
 *.log
+coverage/
+*.tsbuildinfo
+lint-error.txt
+lint-output.txt
+verify_output.txt

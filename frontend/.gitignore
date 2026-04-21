@@ -25,3 +25,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local generated reports
+build-error.txt
+ts_errors.txt
+
+# test output
+coverage/

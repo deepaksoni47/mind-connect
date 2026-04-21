@@ -1,0 +1,38 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Environment files (keep examples)
+.env
+.env.*
+!.env.example
+
+# Logs and runtime artifacts
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Test and coverage output
+coverage/
+
+# Build/cache output across workspaces
+node_modules/
+dist/
+build/
+out/
+.next/
+*.tsbuildinfo
+
+# Local verification/lint reports that are generated ad-hoc
+backend/lint-error.txt
+backend/lint-output.txt
+backend/verify_output.txt
+frontend/build-error.txt
+frontend/ts_errors.txt
+
+# Deployment metadata
+.vercel/

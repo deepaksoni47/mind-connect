@@ -1,4 +1,0 @@
-components/explore-screen.tsx(102,9): error TS2741: Property 'color' is missing in type '{ title: string; icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>; }' but required in type '{ title: string; icon: LucideIcon; color: string; }'.
-components/journal-screen.tsx(278,32): error TS2339: Property 'preview' does not exist on type 'JournalEntrySummary'.
-components/journal-screen.tsx(532,34): error TS2339: Property 'preview' does not exist on type 'JournalEntrySummary'.
-components/journal-screen.tsx(534,38): error TS2339: Property 'preview' does not exist on type 'JournalEntrySummary'.
